@@ -154,9 +154,10 @@
       "path": "skills/polymath-cartographer/SKILL.md",
       "origin": "Author-supplied polymath-cartographer 1.4.0 baseline",
       "original_sha256": "74688c96a454d4fbd92361807bbf654e51b9ad7a02589505bfeb73ccf0bd5c46",
-      "imported_sha256": "02d5918bc59825a0f00895e43e3f2c3adcbb99259eeae4af943c56df980cde9e",
+      "imported_sha256": "91c82bbfa9bb96d6ea17fd20022cd92ec00f746cfa554011830099d7e912b4fb",
       "changes": [
-        "Retarget host metadata; preserve capability version and behavioral contract."
+        "Retarget host metadata; preserve capability version and behavioral contract.",
+        "Tighten discovery description with explicit sibling negative boundaries to prevent multi-skill overlap."
       ]
     },
     {
@@ -212,9 +213,10 @@
       "path": "skills/polymath-data-explorer/SKILL.md",
       "origin": "Author-supplied polymath-data-explorer 1.0.0 baseline",
       "original_sha256": "a7d3425c0e15f87b1fa443974b630b8f58be15d6d7eafea63e2cf22c8d6f7e74",
-      "imported_sha256": "ece445bb739615d37da3b8ea0574a6840fbd5ddb22250bb596e2c92a834498cf",
+      "imported_sha256": "64d38968ba23e508625f81a3d1d1226a173554a59b23caeaf1dd1e0f4660855d",
       "changes": [
-        "Retarget host metadata; preserve capability version and behavioral contract."
+        "Retarget host metadata; preserve capability version and behavioral contract.",
+        "Tighten discovery description with explicit sibling negative boundaries to prevent multi-skill overlap."
       ]
     },
     {
@@ -354,9 +356,10 @@
       "path": "skills/polymath-story-architect/SKILL.md",
       "origin": "Author-supplied polymath-story-architect 1.2.0 baseline",
       "original_sha256": "3456221d51a7243337b86b95c4027a6b0b5cc909cab7bd4f9b240dd196fe42c0",
-      "imported_sha256": "5ec501b9be8b87e6b76732725f1d78ba6058eed53287a7827ce3126dca28adf4",
+      "imported_sha256": "671a46058a8c02a8f7789558bbe36cbfda4580410c8c791278b8e8e64268a9b3",
       "changes": [
-        "Retarget host metadata; preserve capability version and behavioral contract."
+        "Retarget host metadata; preserve capability version and behavioral contract.",
+        "Tighten discovery description with explicit sibling negative boundaries to prevent multi-skill overlap."
       ]
     },
     {
@@ -447,9 +450,10 @@
       "path": "skills/polymath-document-steward/SKILL.md",
       "origin": "Author-supplied polymath-document-steward 1.0.1 baseline",
       "original_sha256": "bf1ae62db5455447396684224a118d7177aff6e0fffc7f5572ca2f8be2c6ba66",
-      "imported_sha256": "c7b4c1d72a4405f7b12876304b01a0552cd1da28354d017464238b0aec126aed",
+      "imported_sha256": "1c1533e7eee0eb5e9b20d33105c622a88eff649a09f44a982785d2fba9ceb77b",
       "changes": [
-        "Retarget host metadata; preserve capability version and behavioral contract."
+        "Retarget host metadata; preserve capability version and behavioral contract.",
+        "Tighten discovery description with explicit sibling negative boundaries to prevent multi-skill overlap."
       ]
     },
     {
@@ -505,9 +509,10 @@
       "path": "skills/polymath-learning-lab/SKILL.md",
       "origin": "Author-supplied polymath-learning-lab 1.0.0 baseline",
       "original_sha256": "a0d4fb22894533317a1a77f3159dbf7e6ff445cb1f5f1b35621a975ea11712c6",
-      "imported_sha256": "d94532350126f176d35d53d83449785ebe1cb94c5dc3fbb75a5ec71a0b272970",
+      "imported_sha256": "f760435f8ac1c6a3fc07428c43017c2a99e5410fa3c7172fcdda601202a7957d",
       "changes": [
-        "Retarget host metadata; preserve capability version and behavioral contract."
+        "Retarget host metadata; preserve capability version and behavioral contract.",
+        "Tighten discovery description with explicit sibling negative boundaries to prevent multi-skill overlap."
       ]
     },
     {
@@ -528,9 +533,10 @@
       "path": "skills/fde-intent-to-spec-compiler/SKILL.md",
       "origin": "Author-supplied fde-intent-to-spec-compiler 1.0.0 baseline",
       "original_sha256": "40030714e0b2d9361dfcae174ca8d470c4755f5140bac9597d9d2ae4805824df",
-      "imported_sha256": "71b2ba8259527bb0fdaad86af78307a4bb3da518b1ac778e7c180fa0b7e755f4",
+      "imported_sha256": "78803522e2daeec2b3c8814b1897cd5f0260c15ee58a6832ec38624362d5a7e7",
       "changes": [
-        "Retarget host metadata; preserve capability version and behavioral contract."
+        "Retarget host metadata; preserve capability version and behavioral contract.",
+        "Tighten discovery description with explicit sibling negative boundaries to prevent multi-skill overlap."
       ]
     },
     {
@@ -558,9 +564,10 @@
       "path": "skills/research-companion/SKILL.md",
       "origin": "Author-supplied research-companion 1.0.0 baseline",
       "original_sha256": "66a615d39c87059442b0822c62e1eb9805df2e94252f1dc82b1b72ae456156bc",
-      "imported_sha256": "b602e0244314fd0d9adf20699e48136869d0e6911d8a9b37f7c91802f5357cba",
+      "imported_sha256": "b081e62b60b3d1392525a10831390df3b742a7cfd1ccfb08bb64b8f91f61ef6f",
       "changes": [
-        "Retarget host metadata; preserve capability version and behavioral contract."
+        "Retarget host metadata; preserve capability version and behavioral contract.",
+        "Tighten discovery description with explicit sibling negative boundaries to prevent multi-skill overlap."
       ]
     }
   ]

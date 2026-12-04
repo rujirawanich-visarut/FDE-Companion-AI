@@ -1,7 +1,12 @@
 ---
 name: polymath-document-steward
-description: Draft or revise reports as Markdown for review, then export the selected revision to editable Word with separate content and layout checks when requested. Use for report drafting, DOCX production or formatting; not analysis alone or casual conversation.
+description: >-
+  Format, check fidelity of, and export selected reports from Markdown to
+  editable Word (.docx) with content and layout verification when requested.
+  Not for narrative strategy or executive framing (use
+  polymath-story-architect), primary analysis, or casual conversation.
 metadata:
+  portable_edition: "0.1.0"
   version: "1.0.1"
   content_contract: "1.0.0"
   deployment_profile: "Portable FDE Companion Harness"

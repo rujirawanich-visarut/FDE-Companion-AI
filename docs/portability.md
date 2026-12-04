@@ -7,7 +7,7 @@ Portable means the core, skill contracts and meaning-preserving handoffs share o
 |---|---|---|
 | Generic | Read HARNESS.md with accessible core and selected skill resources | No native discovery assumed |
 | Codex | Generated workspace guidance and `.agents/skills` | Local package checks; fresh-host behavior still needs a trial |
-| Antigravity | Generated workspace skills and activation prompt | Local package checks; app/CLI/IDE behavior still needs a trial |
+| Antigravity | Generated workspace `AGENTS.md`, `.agents/rules/*.md` (`model_decision`), and `.agents/skills` | Local package checks; app/CLI/IDE behavior still needs a trial |
 | Copilot Agent Builder | Generated agent instructions, core resource skill and seven capability ZIPs | Local package checks; tenant availability/upload/execution still needs a trial |
 
 The exact official sources and check date are in `adapters/*/profile.json`. Guides describe only the selected surfaces. Hosts can change their loading mechanisms; update an adapter instead of forking the core.

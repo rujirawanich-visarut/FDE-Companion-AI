@@ -26,8 +26,61 @@ class PackagingTests(unittest.TestCase):
                     original = ROOT / "skills" / item["id"] / "SKILL.md"
                     self.assertEqual((output / item["entrypoint"]).read_bytes(), original.read_bytes())
                 self.assertEqual((output / "HARNESS.md").read_bytes(), (ROOT / "HARNESS.md").read_bytes())
-                self.assertEqual((output / "AGENTS.md").exists(), host == "codex")
+                self.assertTrue((output / "AGENTS.md").exists())
+                self.assertEqual((output / "AGENTS.md").read_bytes(), (ROOT / f"adapters/{host}/AGENTS.md").read_bytes())
                 self.assertFalse(any(p.name in {"eval", "tests", "tools"} for p in output.iterdir()))
+
+    def test_antigravity_autoload_rules_and_skill_disambiguation(self):
+        import re
+        try:
+            import yaml
+        except ModuleNotFoundError:
+            yaml = None
+
+        with tempfile.TemporaryDirectory() as temp:
+            output = Path(temp) / "antigravity"
+            builder.build("antigravity", output)
+
+            agents_md = output / "AGENTS.md"
+            self.assertTrue(agents_md.is_file())
+            self.assertLess(len(agents_md.read_bytes()), builder.ANTIGRAVITY_RULE_LIMIT)
+
+            rules_dir = output / ".agents/rules"
+            self.assertTrue(rules_dir.is_dir())
+            # Antigravity scans only immediate .md children under .agents/rules/
+            entries = sorted(rules_dir.iterdir())
+            self.assertTrue(all(p.is_file() and p.suffix == ".md" for p in entries))
+            self.assertEqual(
+                [p.name for p in entries],
+                ["epistemic-contract.md", "fde-working-method.md", "routing-and-handoffs.md"],
+            )
+            for rule_path in entries:
+                raw = rule_path.read_bytes()
+                self.assertLess(len(raw), builder.ANTIGRAVITY_RULE_LIMIT)
+                text = raw.decode("utf-8")
+                self.assertTrue(text.startswith("---\n"), f"Frontmatter must start at byte 0: {rule_path.name}")
+                match = re.match(r"^---\n(.*?)\n---\n", text, re.S)
+                self.assertIsNotNone(match, f"Missing YAML frontmatter: {rule_path.name}")
+                if yaml is not None:
+                    meta = yaml.safe_load(match.group(1))
+                    self.assertEqual(meta.get("trigger"), "model_decision")
+                    self.assertIsInstance(meta.get("description"), str)
+                    self.assertTrue(20 <= len(meta["description"]) <= 512)
+                else:
+                    self.assertIn("trigger: model_decision\n", match.group(1))
+                    self.assertRegex(match.group(1), r'description: ".+"')
+
+            skill_files = sorted((output / ".agents/skills").glob("*/SKILL.md"))
+            self.assertEqual(len(skill_files), 7)
+            for skill_path in skill_files:
+                text = skill_path.read_text(encoding="utf-8")
+                match = re.match(r"^---\n(.*?)\n---", text, re.S)
+                self.assertIsNotNone(match, f"Missing skill frontmatter: {skill_path}")
+                if yaml is not None:
+                    meta = yaml.safe_load(match.group(1))
+                    desc = meta["description"]
+                    self.assertLessEqual(len(desc), 512, f"Keep discovery description concise: {meta['name']}")
+                    self.assertIn("Not for", desc, f"Expected explicit negative boundary: {meta['name']}")
 
     def test_copilot_zips_have_root_entrypoint_and_preserved_notice(self):
         with tempfile.TemporaryDirectory() as temp:

@@ -1,11 +1,11 @@
 ---
 name: research-companion
 description: >-
-  Help research a question through scoped source discovery, evidence comparison,
-  targeted follow-up searches and source-grounded synthesis. Use for requested
-  research, evidence or literature reviews, and multi-source investigations.
-  Ordinary summaries, translations, brainstorming and questions adequately
-  answered from one source do not need the full research workflow.
+  Conduct requested multi-source research, literature or evidence reviews,
+  scoped source discovery, cross-source comparison and follow-up searches. Not
+  for supplied graph/diagram/trace topology analysis (use
+  polymath-cartographer), raw CSV/Excel computation (use
+  polymath-data-explorer), or single-source summaries.
 metadata:
   portable_edition: "0.1.0"
   version: "1.0.0"

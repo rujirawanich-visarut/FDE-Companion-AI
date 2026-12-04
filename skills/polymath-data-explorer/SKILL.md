@@ -1,6 +1,11 @@
 ---
 name: polymath-data-explorer
-description: Explore accessible CSV, TSV and Excel tables to inspect quality, compute descriptive evidence, compare groups, inspect associations/time patterns and create source-bound analytical charts. Use for data exploration and empirical follow-up to Polymath hypotheses; an image alone is not raw respondent data.
+description: >-
+  Explore accessible raw CSV, TSV and Excel tables to check data quality,
+  compute descriptive evidence, compare groups and create source-bound
+  analytical charts. Not for chart images or diagrams without raw tabular data
+  (use polymath-cartographer) or multi-source literature search (use
+  research-companion).
 metadata:
   portable_edition: "0.1.0"
   version: "1.0.0"

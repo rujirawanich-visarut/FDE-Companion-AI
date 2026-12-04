@@ -40,7 +40,7 @@ The source archive is for sharing/development, not a single runtime skill upload
 | Host | Prepared binding | Guide |
 |---|---|---|
 | Codex | Workspace `AGENTS.md`, core and native skill folders | [Codex](adapters/codex/README.md) |
-| Antigravity | Workspace skills plus an explicit activation prompt | [Antigravity](adapters/antigravity/README.md) |
+| Antigravity | Workspace `AGENTS.md`, progressive `.agents/rules/*.md`, and `.agents/skills` | [Antigravity](adapters/antigravity/README.md) |
 | Microsoft 365 Copilot Agent Builder | Agent instructions and separate skill ZIPs | [Copilot](adapters/copilot/README.md) |
 
 Adapters preserve the same source contracts while changing loading/resource paths. Same core does not promise identical model responses, tool access or permissions. Follow the generated guide rather than uploading the repository or its evaluation answers.

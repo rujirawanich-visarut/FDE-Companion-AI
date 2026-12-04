@@ -2,9 +2,11 @@
   "host": "antigravity",
   "documentation_checked": "2026-12-04",
   "official_sources": [
-    "https://antigravity.google/docs/skills"
+    "https://antigravity.google/docs/skills",
+    "https://antigravity.google/docs/rules",
+    "https://antigravity.google/docs/customization-discovery"
   ],
-  "package_binding": "native workspace",
+  "package_binding": "native workspace (AGENTS.md + .agents/rules + .agents/skills)",
   "host_trial": "NOT_RUN",
   "installation_performed": false
 }

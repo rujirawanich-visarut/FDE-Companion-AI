@@ -1,6 +1,11 @@
 ---
 name: polymath-cartographer
-description: Analyze supplied graphs, diagrams, statistical charts, conceptual images and layered presentation packs to expose structural tensions, hidden assumptions, evidence gaps and competing explanations or topologies. Explore evidence and compare representations with documents or supplied operational traces. Use for structural reasoning; narrative redesign and slide production are separate tasks.
+description: >-
+  Analyze supplied graphs, diagrams, chart images, conceptual visuals,
+  presentation packs or operational traces to expose structural tensions,
+  assumptions and evidence gaps. Not for open multi-source research (use
+  research-companion), raw CSV/Excel tables (use polymath-data-explorer), or
+  slide/narrative redesign (use polymath-story-architect).
 metadata:
   portable_edition: "0.1.0"
   version: "1.4.0"

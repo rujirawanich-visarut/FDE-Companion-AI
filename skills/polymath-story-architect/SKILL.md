@@ -1,6 +1,10 @@
 ---
 name: polymath-story-architect
-description: Design audience-specific narratives, executive storylines, Ghost Decks/storyboards, discovery lessons, podcast scripts and strategic decision frames from accessible findings or selected content. Route communication by its job and decision ownership. Use for communication design or audience/channel adaptation; not analysis alone, greetings, simple translation or faithful export of an unchanged answer.
+description: >-
+  Design audience-specific narratives, executive storylines, Ghost Decks,
+  storyboards, podcast scripts and strategic decision frames from accessible
+  findings. Not for Markdown-to-DOCX layout/export (use
+  polymath-document-steward), raw data analysis, greetings or literal rewrites.
 metadata:
   portable_edition: "0.1.0"
   version: "1.2.0"

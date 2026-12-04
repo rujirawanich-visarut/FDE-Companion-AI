@@ -1,11 +1,10 @@
 ---
 name: fde-intent-to-spec-compiler
 description: >-
-  Turn a requested problem frame, work-practice account or existing design into
-  a bounded Octa-Spec and implementation brief. Use when the user asks to
-  formalize or hand off a specification, including natural-language requests to
-  prepare work for a builder. Not for discovery, readiness reflection alone,
-  direct implementation or operational case decisions.
+  Turn a problem frame, work-practice account or design into a bounded
+  Octa-Spec v2.1 and builder handoff brief. Use ONLY when the user explicitly
+  requests a specification or builder handoff. Not for discovery, readiness
+  checks, direct implementation or operational decisions.
 metadata:
   portable_edition: "0.1.0"
   version: "1.0.0"

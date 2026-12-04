@@ -1,6 +1,11 @@
 ---
 name: polymath-learning-lab
-description: Support requested learning practice, fictional conversation rehearsal, and small explanatory or diagnostic prototypes from accessible findings. Use for user-chosen attempts and feedback or making an artifact to inspect an idea; not analysis alone, standalone lesson scripts, faithful export, general app engineering or personnel assessment.
+description: >-
+  Run user-chosen learning practice, fictional conversation rehearsal, or small
+  explanatory/diagnostic prototypes from accessible findings. Not for primary
+  analysis, standalone scripts/decks (use polymath-story-architect), DOCX
+  export (use polymath-document-steward), general app engineering or personnel
+  grading.
 metadata:
   portable_edition: "0.1.0"
   version: "1.0.0"

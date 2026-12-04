@@ -53,6 +53,11 @@
       "treatment": "runtime, operational fixture or development code"
     },
     {
+      "path": "adapters/antigravity/AGENTS.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
       "path": "adapters/antigravity/README.md",
       "license": "CC-BY-SA-4.0",
       "treatment": "explanatory documentation"

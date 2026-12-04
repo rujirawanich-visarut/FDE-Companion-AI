@@ -13,6 +13,34 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 HOSTS = ("codex", "antigravity", "copilot")
+ANTIGRAVITY_RULE_LIMIT = 24_576
+ANTIGRAVITY_CORE_RULES = (
+    (
+        "core/fde-working-method.md",
+        ".agents/rules/fde-working-method.md",
+        "Apply for FDE work-practice discovery, field checks, pilot feedback, or returning real-world evidence to design.",
+    ),
+    (
+        "core/epistemic-contract.md",
+        ".agents/rules/epistemic-contract.md",
+        "Apply when evidence status, source snapshots, missing data, or human decision authority materially affect a conclusion or action.",
+    ),
+    (
+        "core/routing-and-handoffs.md",
+        ".agents/rules/routing-and-handoffs.md",
+        "Apply for composite multi-capability work, cross-skill disambiguation, or preparing a handoff for another recipient or fresh chat.",
+    ),
+)
+
+
+def antigravity_rule_bytes(source_bytes: bytes, description: str) -> bytes:
+    """Wrap a core contract with valid Antigravity model_decision YAML frontmatter at line 1."""
+    body = source_bytes.decode("utf-8").lstrip("\ufeff")
+    frontmatter = f"---\ntrigger: model_decision\ndescription: {json.dumps(description, ensure_ascii=False)}\n---\n"
+    data = (frontmatter + body).encode("utf-8")
+    if len(data) > ANTIGRAVITY_RULE_LIMIT:
+        raise ValueError(f"Antigravity rule exceeds {ANTIGRAVITY_RULE_LIMIT}-byte limit ({len(data)} bytes)")
+    return data
 
 
 def digest(data: bytes) -> str:
@@ -120,10 +148,18 @@ def build(host: str, destination: Path, root: Path = ROOT) -> dict:
             output[target] = data
         for skill in bindings["skills"]:
             skill["entrypoint"] = ".agents/" + skill["entrypoint"]
+        start = "Read HARNESS.md and apply it to this FDE Companion task. Use catalog.json to locate selected skills; begin from my case and preserve evidence, exceptions and human authority."
         if host == "codex":
             output["AGENTS.md"] = checked_file(root, "adapters/codex/AGENTS.md").read_bytes()
-        start = "Read HARNESS.md and apply it to this FDE Companion task. Use catalog.json to locate selected skills; begin from my case and preserve evidence, exceptions and human authority."
-        host_text = f"# {host.title()} workspace\n\nOpen this fresh workspace in {host}. Use this activation prompt:\n\n> {start}\n\nSkills are under .agents/skills. Resolve actual resources/tools in the host. No global configuration was changed. Native discovery and conversational behavior have not been tested by this build. Do not use evaluation answers as input.\n"
+            host_text = f"# Codex workspace\n\nOpen this fresh workspace in codex. Use this activation prompt:\n\n> {start}\n\nSkills are under .agents/skills. Resolve actual resources/tools in the host. No global configuration was changed. Native discovery and conversational behavior have not been tested by this build. Do not use evaluation answers as input.\n"
+        else:
+            agents_bytes = checked_file(root, "adapters/antigravity/AGENTS.md").read_bytes()
+            if len(agents_bytes) > ANTIGRAVITY_RULE_LIMIT:
+                raise ValueError(f"Antigravity AGENTS.md exceeds {ANTIGRAVITY_RULE_LIMIT}-byte limit ({len(agents_bytes)} bytes)")
+            output["AGENTS.md"] = agents_bytes
+            for src_path, rule_target, description in ANTIGRAVITY_CORE_RULES:
+                output[rule_target] = antigravity_rule_bytes(inputs[src_path], description)
+            host_text = f"# Antigravity workspace\n\nOpen this fresh workspace in Antigravity (App, CLI `agy`, or IDE) and start directly with your case.\n\nAuto-load layout included:\n- `AGENTS.md`: always-on workspace stance, direct-first restraint, and single-primary-skill routing.\n- `.agents/rules/*.md`: three `trigger: model_decision` progressive rules for working method, epistemic contract, and handoffs.\n- `.agents/skills/*`: seven bounded skills with explicit negative routing boundaries.\n\nOptional manual activation prompt (if you want to force loading explicitly):\n\n> {start}\n\nResolve actual resources/tools in the host. No global configuration was changed. Native discovery and conversational behavior have not been tested by this build. Do not use evaluation answers as input.\n"
     else:
         bindings["mode"] = "native_inventory"
         if len(bindings["skills"]) + 1 > 8:
