@@ -1,0 +1,10 @@
+{
+  "host": "antigravity",
+  "documentation_checked": "2026-12-04",
+  "official_sources": [
+    "https://antigravity.google/docs/skills"
+  ],
+  "package_binding": "native workspace",
+  "host_trial": "NOT_RUN",
+  "installation_performed": false
+}

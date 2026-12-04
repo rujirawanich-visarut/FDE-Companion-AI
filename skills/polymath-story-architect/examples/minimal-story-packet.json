@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0.0",
+  "packet_id": "example-story",
+  "revision": 1,
+  "sources": [
+    {
+      "id": "demo",
+      "kind": "json",
+      "version": "synthetic-example-1",
+      "data": {
+        "mean": 2.5,
+        "unit": "hours",
+        "n": 4,
+        "note": "Authored illustration, not an actual plant or survey result."
+      },
+      "snapshot_sha256": "45897f43d4f2bd6add68c6a0efbe2df885bb3b5879dbbb4976461d782f11a933"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "The illustrative mean is 2.5 hours over four synthetic records.",
+      "kind": "source-reported",
+      "evidence_refs": [
+        {
+          "source_id": "demo",
+          "pointer": "/mean"
+        }
+      ],
+      "scope": "Authored example only, not causal evidence.",
+      "required_qualifiers": [
+        {
+          "id": "q1",
+          "text": "ข้อมูลจำลอง ไม่ใช่ข้อพิสูจน์เหตุและผล"
+        }
+      ],
+      "revision_triggers": [
+        "A different selected dataset changes this summary."
+      ],
+      "contradicts": [],
+      "anchors": [
+        {
+          "id": "a1",
+          "source_ref": {
+            "source_id": "demo",
+            "pointer": "/mean"
+          },
+          "value": "2.5",
+          "display": "2.5",
+          "rounding": {
+            "mode": "exact"
+          },
+          "unit": "hours",
+          "unit_ref": {
+            "source_id": "demo",
+            "pointer": "/unit"
+          },
+          "denominator": 4,
+          "denominator_ref": {
+            "source_id": "demo",
+            "pointer": "/n"
+          }
+        }
+      ]
+    }
+  ],
+  "communication": {
+    "audience": "ผู้บริหารในสถานการณ์สมมติ",
+    "outcome": "เข้าใจขอบเขตของผลสรุป",
+    "channel": "executive brief",
+    "language": "th",
+    "resolution": "answer_first",
+    "requested_change": "Illustrative adaptation only"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "function": "orient",
+      "headline": "เริ่มจากสิ่งที่ข้อมูลบอกได้",
+      "body": "ค่าเฉลี่ยตัวอย่างคือ 2.5 ชั่วโมง ข้อมูลจำลอง ไม่ใช่ข้อพิสูจน์เหตุและผล",
+      "claim_refs": [
+        "c1"
+      ],
+      "qualifier_refs": [
+        {
+          "claim_id": "c1",
+          "qualifier_id": "q1",
+          "surface": "ข้อมูลจำลอง ไม่ใช่ข้อพิสูจน์เหตุและผล"
+        }
+      ],
+      "anchor_refs": [
+        {
+          "claim_id": "c1",
+          "anchor_id": "a1",
+          "surface": "2.5"
+        }
+      ],
+      "visual_intent": "none",
+      "transition": "เปิดคำถามว่าอะไรควรตรวจต่อ"
+    }
+  ],
+  "discovery_requests": [],
+  "review_scope": "declared_structure_only"
+}

@@ -1,0 +1,10 @@
+{
+  "host": "copilot",
+  "documentation_checked": "2026-12-04",
+  "official_sources": [
+    "https://learn.microsoft.com/en-us/plugins/agent-builder-add-skills"
+  ],
+  "package_binding": "Agent Builder instructions and skill ZIPs",
+  "host_trial": "NOT_RUN",
+  "installation_performed": false
+}

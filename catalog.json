@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "harness_version": "0.1.0",
+  "mode": "filesystem",
+  "skills": [
+    {
+      "id": "polymath-cartographer",
+      "source_version": "1.4.0",
+      "portable_edition": "0.1.0",
+      "entrypoint": "skills/polymath-cartographer/SKILL.md"
+    },
+    {
+      "id": "polymath-data-explorer",
+      "source_version": "1.0.0",
+      "portable_edition": "0.1.0",
+      "entrypoint": "skills/polymath-data-explorer/SKILL.md"
+    },
+    {
+      "id": "research-companion",
+      "source_version": "1.0.0",
+      "portable_edition": "0.1.0",
+      "entrypoint": "skills/research-companion/SKILL.md"
+    },
+    {
+      "id": "fde-intent-to-spec-compiler",
+      "source_version": "1.0.0",
+      "portable_edition": "0.1.0",
+      "entrypoint": "skills/fde-intent-to-spec-compiler/SKILL.md"
+    },
+    {
+      "id": "polymath-learning-lab",
+      "source_version": "1.0.0",
+      "portable_edition": "0.1.0",
+      "entrypoint": "skills/polymath-learning-lab/SKILL.md"
+    },
+    {
+      "id": "polymath-story-architect",
+      "source_version": "1.2.0",
+      "portable_edition": "0.1.0",
+      "entrypoint": "skills/polymath-story-architect/SKILL.md"
+    },
+    {
+      "id": "polymath-document-steward",
+      "source_version": "1.0.1",
+      "portable_edition": "0.1.0",
+      "entrypoint": "skills/polymath-document-steward/SKILL.md"
+    }
+  ]
+}

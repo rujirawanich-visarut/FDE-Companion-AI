@@ -1,0 +1,616 @@
+{
+  "schema_version": "1.0",
+  "scope": "Selected files in this new source tree only; preserve upstream notices and exceptions",
+  "files": [
+    {
+      "path": ".gitignore",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "AGENTS.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "license": "CC-BY-SA-4.0",
+      "treatment": "explanatory documentation"
+    },
+    {
+      "path": "HARNESS.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "LICENSE.md",
+      "license": "CC-BY-SA-4.0",
+      "treatment": "explanatory documentation"
+    },
+    {
+      "path": "LICENSES/AGPL-3.0-only.txt",
+      "treatment": "license-text",
+      "license_text": "AGPL-3.0-only"
+    },
+    {
+      "path": "LICENSES/CC-BY-SA-4.0.txt",
+      "treatment": "license-text",
+      "license_text": "CC-BY-SA-4.0"
+    },
+    {
+      "path": "NOTICE.txt",
+      "license": "MIT AND CC-BY-SA-4.0",
+      "treatment": "project notice with retained upstream text"
+    },
+    {
+      "path": "README.md",
+      "license": "CC-BY-SA-4.0",
+      "treatment": "explanatory documentation"
+    },
+    {
+      "path": "VERSION",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "adapters/antigravity/README.md",
+      "license": "CC-BY-SA-4.0",
+      "treatment": "explanatory documentation"
+    },
+    {
+      "path": "adapters/antigravity/profile.json",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "adapters/codex/AGENTS.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "adapters/codex/README.md",
+      "license": "CC-BY-SA-4.0",
+      "treatment": "explanatory documentation"
+    },
+    {
+      "path": "adapters/codex/profile.json",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "adapters/copilot/README.md",
+      "license": "CC-BY-SA-4.0",
+      "treatment": "explanatory documentation"
+    },
+    {
+      "path": "adapters/copilot/core-skill.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "adapters/copilot/profile.json",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "catalog.json",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "core/epistemic-contract.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "core/fde-working-method.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "core/routing-and-handoffs.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "docs/BASELINE_PROVENANCE.json",
+      "license": "CC-BY-SA-4.0",
+      "treatment": "explanatory documentation"
+    },
+    {
+      "path": "docs/SPEC.md",
+      "license": "CC-BY-SA-4.0",
+      "treatment": "explanatory documentation"
+    },
+    {
+      "path": "docs/VERIFICATION.md",
+      "license": "CC-BY-SA-4.0",
+      "treatment": "explanatory documentation"
+    },
+    {
+      "path": "docs/architecture.md",
+      "license": "CC-BY-SA-4.0",
+      "treatment": "explanatory documentation"
+    },
+    {
+      "path": "docs/portability.md",
+      "license": "CC-BY-SA-4.0",
+      "treatment": "explanatory documentation"
+    },
+    {
+      "path": "eval/README.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "eval/cases.json",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "eval/rubric.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "examples/field-account.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "examples/intake.csv",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "examples/workflow.json",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "license-map.json",
+      "license": "CC-BY-SA-4.0",
+      "treatment": "explanatory documentation"
+    },
+    {
+      "path": "requirements-dev.txt",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "requirements-optional.txt",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/fde-intent-to-spec-compiler/SKILL.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/fde-intent-to-spec-compiler/references/octa-spec-v2_1.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/fde-intent-to-spec-compiler/references/runtime-profiles.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-cartographer/NOTICE.txt",
+      "license": "MIT",
+      "treatment": "retained upstream notice"
+    },
+    {
+      "path": "skills/polymath-cartographer/SKILL.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-cartographer/examples/chart-review.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-cartographer/examples/evidence-explorer.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-cartographer/examples/graph-review.json",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-cartographer/examples/layered-presentation-review.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-cartographer/examples/metaphor-review.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-cartographer/examples/recorded-trace.json",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-cartographer/examples/sequence-model.json",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-cartographer/references/bounded-interpretation.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-cartographer/references/chart-analysis.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-cartographer/references/cross-domain-relational-matrix.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-cartographer/references/evidence-and-output.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-cartographer/references/evidence-search.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-cartographer/references/governed-artifact-review.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-cartographer/references/graph-contract.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-cartographer/references/presentation-pack-analysis.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-cartographer/references/representation-comparison.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-cartographer/references/trace-contract.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-cartographer/references/visual-brief.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-cartographer/scripts/analyze_graph.py",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-cartographer/scripts/compare_trace.py",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-data-explorer/SKILL.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-data-explorer/examples/bounded-data-reading.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-data-explorer/examples/exploration-request.json",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-data-explorer/references/data-contract.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-data-explorer/references/interpretation-boundaries.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-data-explorer/references/runtime-and-recovery.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-data-explorer/scripts/explore_data.py",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-data-explorer/scripts/render_plots.py",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-document-steward/SKILL.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-document-steward/assets/design-tokens.json",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-document-steward/examples/evidence-report.content.json",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-document-steward/examples/evidence-report.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-document-steward/references/content-contract.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-document-steward/references/design-presets.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-document-steward/references/fidelity-and-visual-review.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-document-steward/references/review-first-workflow.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-document-steward/references/runtime-operations.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-document-steward/scripts/check_document_fidelity.py",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-document-steward/scripts/document_contract.py",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-document-steward/scripts/prepare_document.py",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-document-steward/scripts/render_docx.py",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-learning-lab/SKILL.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-learning-lab/examples/one-evidence-three-practices.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-learning-lab/examples/transfer-and-revision.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-learning-lab/references/attempt-and-feedback.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-learning-lab/references/conversation-rehearsal.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-learning-lab/references/handoffs-and-runtime.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-learning-lab/references/learning-loop.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-learning-lab/references/maker.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-story-architect/SKILL.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-story-architect/examples/executive-decision-routing.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-story-architect/examples/governed-executive-one-pager.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-story-architect/examples/governed-policy-summary.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-story-architect/examples/governed-strategic-options.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-story-architect/examples/minimal-story-packet.json",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-story-architect/examples/shared-evidence-three-audiences.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-story-architect/examples/simple-visual-bypass.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-story-architect/examples/strategic-facilitation-routing.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-story-architect/examples/transformation-routing.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-story-architect/references/discovery-feedback.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-story-architect/references/executive-decision-one-pager.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-story-architect/references/framework-selection.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-story-architect/references/governed-artifact-contract.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-story-architect/references/meaning-and-story-contract.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-story-architect/references/narrative-routing.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-story-architect/references/runtime-and-recovery.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-story-architect/references/steward-handoff.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-story-architect/references/strategic-facilitation.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/polymath-story-architect/scripts/check_story_packet.py",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/research-companion/SKILL.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/research-companion/examples/research-and-omission-cases.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/research-companion/references/evidence-and-claims.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "skills/research-companion/references/research-workflow.md",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "tests/test_helpers.py",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "tests/test_packaging.py",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "tests/test_source_release.py",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "tests/test_validation.py",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "tools/build_host_package.py",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "tools/build_source_release.py",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "tools/update_license_inventory.py",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    },
+    {
+      "path": "tools/validate.py",
+      "license": "AGPL-3.0-only",
+      "treatment": "runtime, operational fixture or development code"
+    }
+  ]
+}

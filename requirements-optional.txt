@@ -1,0 +1,4 @@
+# Install only for the selected operations, with the host/user's authorization.
+openpyxl
+matplotlib
+python-docx

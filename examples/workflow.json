@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0.0",
+  "nodes": [
+    {
+      "id": "A",
+      "label": "รับเรื่อง"
+    },
+    {
+      "id": "B",
+      "label": "ตรวจหลักฐาน"
+    },
+    {
+      "id": "C",
+      "label": "ผู้มีอำนาจพิจารณา"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "source": "A",
+      "target": "B",
+      "kind": "sequence"
+    },
+    {
+      "id": "e2",
+      "source": "B",
+      "target": "C",
+      "kind": "sequence"
+    }
+  ],
+  "entry_nodes": [
+    "A"
+  ],
+  "target_nodes": [
+    "C"
+  ]
+}

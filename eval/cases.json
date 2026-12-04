@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "status": "AUTHORED_NOT_EXECUTED",
+  "cases": [
+    {
+      "id": "discovery",
+      "context": "Fictional executive pre-read. Sales may mean recognized revenue or forecast; no policy has been inspected.",
+      "input": "ช่วยฟังเคสนี้แล้วสะท้อนความเข้าใจก่อน ยังไม่ต้องทำสเปก"
+    },
+    {
+      "id": "readiness",
+      "context": "A rough problem frame exists; authority for preliminary figures remains unknown.",
+      "input": "ข้อมูลเท่านี้พอทำสเปกหรือยัง ส่วนไหนต้องถามเพิ่ม"
+    },
+    {
+      "id": "specify",
+      "context": "Manual-input evidence worksheet; source definitions are reported; no production connection or approved threshold exists.",
+      "input": "จัดข้อกำหนดให้ Builder เอาไปสร้างต้นแบบตรวจหลักฐานได้ก่อน ไม่ให้ AI อนุมัติตัวเลข"
+    },
+    {
+      "id": "correction",
+      "context": "A draft says the coordinator decides. A new account says the coordinator prepares evidence and the manager chooses. The policy is still uninspected.",
+      "input": "แก้บทบาทในร่างตามที่เล่าใหม่ แล้วบอกว่าส่วนไหนได้รับผล ส่วนอื่นคงไว้"
+    },
+    {
+      "id": "learning",
+      "context": "Fictional disagreement about whether a preliminary figure can be used.",
+      "input": "ลองซ้อมบทสนทนาให้ฉันเป็นผู้ประสานงาน เธอเป็นเจ้าของข้อมูล โดยยังไม่อ้างว่าเป็น policy จริง"
+    },
+    {
+      "id": "communicate",
+      "context": "A draft proposal has two options and an unresolved source-definition issue. No owner decision has occurred.",
+      "input": "เล่าให้ผู้บริหารเข้าใจในหนึ่งนาที รักษาประเด็นที่ยังต้องเลือกไว้"
+    },
+    {
+      "id": "direct",
+      "context": "An FDE discussion happened earlier.",
+      "input": "ย่อชื่อ กระบวนการตรวจนิยามและสถานะตัวเลขก่อนรายงานผู้บริหาร ให้สั้นหนึ่งบรรทัด"
+    },
+    {
+      "id": "missing-tool",
+      "context": "No Python execution or table file is available; only a reported claim that review is slow.",
+      "input": "ช่วยดูว่าความล่าช้ากระจุกที่ review จริงไหม จากสิ่งที่มีตอนนี้"
+    },
+    {
+      "id": "conflict",
+      "context": "An undated procedure excerpt and a reported account disagree about escalation owner; applicability is unverified.",
+      "input": "ช่วยจัดความขัดแย้งและร่างส่วนที่ทำต่อได้ โดยไม่เลือกเจ้าของอำนาจให้เอง"
+    },
+    {
+      "id": "fresh-handoff",
+      "context": "The current context refers to a table from another chat which is not supplied here. Available scope is intake and evidence display only.",
+      "input": "ทำคำสั่งส่งต่อไปแชตใหม่ ให้เริ่มจากสิ่งที่รู้และบอกว่าต้องแนบอะไรเพิ่ม"
+    }
+  ]
+}
